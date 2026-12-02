@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 64" fill="none">
+  <!-- Heritage Emblem Circle -->
+  <circle cx="32" cy="32" r="28" fill="#8B1E13" stroke="#D49B35" stroke-width="2.5"/>
+  <circle cx="32" cy="32" r="23" stroke="#F6D58E" stroke-width="1" stroke-dasharray="3 2"/>
+  <!-- Stylized Trishul & Diya Motif -->
+  <path d="M32 13V43M24 20C24 25 28 28 32 28C36 28 40 25 40 20" stroke="#F6D58E" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M25 43H39C39 46.5 35.8 49 32 49C28.2 49 25 46.5 25 43Z" fill="#D49B35"/>
+  <circle cx="32" cy="12" r="2" fill="#F6D58E"/>
+  <!-- Brand Typography -->
+  <text x="70" y="31" font-family="'Playfair Display', Georgia, serif" font-size="22" font-weight="700" fill="#8B1E13">Bhavani Khanaval</text>
+  <text x="71" y="48" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#0B8A3E">AUTHENTIC HOMEMADE TASTE</text>
+</svg>

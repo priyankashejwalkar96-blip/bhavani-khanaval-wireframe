@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kokan Swad | Hotel &amp; Coastal Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- TOP HEADER BAR -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="top-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f6d58e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          Mon &ndash; Sun: 11:00 AM &ndash; 11:30 PM
+        </span>
+        <span class="top-sep">|</span>
+        <span class="top-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f6d58e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          Tharmax Chowk, Chinchwad 411019
+        </span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+919819152017" class="top-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f6d58e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          +91 98191 52017
+        </a>
+        <span class="top-sep">|</span>
+        <a href="mailto:info@bhavanikhanaval.com" class="top-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f6d58e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          info@bhavanikhanaval.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. STICKY HEADER / NAVIGATION (Exact Header + Custom Logo) -->
+  <header class="site-header" id="home">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Bhavani Khanaval Home">
+        <img src="images/logo.svg" alt="Bhavani Khanaval Logo" height="46" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="active">HOME</a>
+        <a href="#story">OUR STORY</a>
+        <div class="nav-dropdown">
+          <a href="#menu">MENU <span class="caret">&#9662;</span></a>
+          <div class="dropdown-menu">
+            <a href="#veg-thali">Veg Thali</a>
+            <a href="#egg-thali">Egg Thali</a>
+            <a href="#chicken-thali">Chicken Thali</a>
+            <a href="#mutton-thali">Mutton Thali</a>
+            <a href="#mutton-fry-thali">Mutton Fry Thali</a>
+            <a href="#drinks">Drinks (Buttermilk / Solkadi)</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <a href="#services">OUR OFFERINGS <span class="caret">&#9662;</span></a>
+          <div class="dropdown-menu">
+            <a href="#services">Family Dine-In</a>
+            <a href="#services">Boutique Hotel Rooms</a>
+            <a href="#services">Catering &amp; Party Orders</a>
+          </div>
+        </div>
+        <a href="#diaries">OUR DIARIES</a>
+        <a href="#blog">TASTE TALKS</a>
+        <a href="#contact">CONTACT US</a>
+      </nav>
+      <button type="button" class="btn-enquiry" id="openEnquiryModal">
+        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+          <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+        </svg>
+        ENQUIRY NOW
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO BANNER SLIDER -->
+    <section class="hero">
+      <div class="hero-slider" id="heroSlider">
+        <div class="hero-slide active" style="background-image: url('images/entrance.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/dining-hall.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/family-dining.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/reception.jpg');"></div>
+      </div>
+      <button class="slider-btn prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+      <button class="slider-btn next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+
+    </section>
+
+    <!-- 2B. STATS COUNTER STRIP -->
+    <section class="counter-section">
+      <div class="container">
+        <div class="counter-grid">
+          <div class="counter-card">
+            <h3 class="counter-num" data-target="10000">+0</h3>
+            <p>Happy Customers</p>
+          </div>
+          <div class="counter-card">
+            <h3 class="counter-num" data-target="500">+0</h3>
+            <p>Events Catered</p>
+          </div>
+          <div class="counter-card">
+            <h3 class="counter-num" data-target="17">+0</h3>
+            <p>Years of Experience</p>
+          </div>
+          <div class="counter-card">
+            <h3 class="counter-num" data-target="200">+0</h3>
+            <p>Dishes Served</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3B. WELCOME TO BHAVANI KHANAVAL -->
+    <section class="section welcome-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Where Every Bite Tells A Story Of Authentic Homemade Taste</span>
+          <h2>WELCOME TO BHAVANI KHANAVAL</h2>
+        </div>
+
+        <div class="split-grid">
+          <div class="image-frame video-frame">
+            <video controls poster="images/dining-hall.jpg" preload="metadata">
+              <source src="images/bhavani-video.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="story-content welcome-card">
+            <p>
+              We&rsquo;re delighted to welcome you to <strong>Bhavani Khanaval</strong>,
+              your home for authentic and soul-satisfying Maharashtrian &amp; Konkani
+              cuisine. Every dish is crafted with love, freshly ground in-house
+              masalas, and generations of culinary wisdom.
+            </p>
+            <p>
+              Whether you&rsquo;re here for a wholesome Veg Thali, a spicy Chicken or
+              Mutton Fry Thali, a comforting glass of Solkadhi, or just a taste of
+              home, we promise a dining experience rooted in tradition, taste, and
+              togetherness.
+            </p>
+            <p>
+              Thank you for choosing us &mdash; <em>Swadacha Aswad Ghyayla Nakki Ya!</em>
+            </p>
+            <a href="#contact" class="btn btn-primary" style="margin-top: 10px;">Get In Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 4. SIGNATURE MENU -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Signature Menu</span>
+          <h2>Bhavani Khanaval Royal Thalis</h2>
+          <p>
+            Prepared fresh to order with traditional Konkani masalas. Available for
+            dine-in, takeaway, and doorstep delivery.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" id="veg-thali">
+            <div class="menu-card-top">
+              <span class="badge badge-veg">Pure Veg</span>
+              <span class="price">&#8377;120</span>
+            </div>
+            <h3>Veg Thali (शाकाहारी थाळी)</h3>
+            <p>
+              2 Bhaji, 3 Chapati or 2 Bhakari, 1 Dal, 1 Papad, Pickle &amp; Rice.
+            </p>
+          </article>
+
+          <article class="menu-card" id="egg-thali">
+            <div class="menu-card-top">
+              <span class="badge badge-nonveg">Egg</span>
+              <span class="price">&#8377;160</span>
+            </div>
+            <h3>Egg Thali (अंडा थाळी)</h3>
+            <p>
+              2 Egg, Curry, 3 Chapati or 2 Bhakari &amp; Rice.
+            </p>
+          </article>
+
+          <article class="menu-card" id="chicken-thali">
+            <div class="menu-card-top">
+              <span class="badge badge-nonveg">Popular</span>
+              <span class="price">&#8377;250</span>
+            </div>
+            <h3>Chicken Thali (चिकन थाळी)</h3>
+            <p>
+              Curry Chicken (4-5 Pieces), 3 Chapati or 2 Bhakari &amp; Rice.
+            </p>
+          </article>
+
+          <article class="menu-card" id="mutton-thali">
+            <div class="menu-card-top">
+              <span class="badge badge-nonveg">Special</span>
+              <span class="price">&#8377;360</span>
+            </div>
+            <h3>Mutton Thali (मटण थाळी)</h3>
+            <p>
+              Mutton Curry (4-5 Pieces), 3 Chapati or 2 Bhakari &amp; Rice.
+            </p>
+          </article>
+
+          <article class="menu-card" id="mutton-fry-thali">
+            <div class="menu-card-top">
+              <span class="badge badge-nonveg">Chef's Special</span>
+              <span class="price">&#8377;390</span>
+            </div>
+            <h3>Mutton Fry Thali (मटण फ्राय थाळी)</h3>
+            <p>
+              Mutton Fry (3-5 Pieces), Curry, 3 Chapati or 2 Bhakari &amp; Indrayani Rice.
+            </p>
+          </article>
+
+          <article class="menu-card" id="drinks">
+            <div class="menu-card-top">
+              <span class="badge badge-veg">Drinks</span>
+              <span class="price">&#8377;45</span>
+            </div>
+            <h3>Buttermilk &amp; Solkadi</h3>
+            <p>
+              1. Buttermilk (ताक) &mdash; &#8377;45 &bull; 2. Solkadi (सोलकडी) &mdash; &#8377;45.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4B. CHEF'S SIGNATURE DISHES SLIDER -->
+    <section class="section signature-slider-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" style="color: #e2513e;">Top Picks from Our Kitchen</span>
+          <h2 style="color: #ffffff;">CHEF&rsquo;S SIGNATURE DISHES</h2>
+        </div>
+
+        <div class="dish-slider-wrap">
+          <div class="dish-track" id="dishTrack">
+            <div class="dish-card">
+              <img src="images/entrance.jpg" alt="Veg Thali" />
+              <h4>Veg Thali</h4>
+            </div>
+            <div class="dish-card">
+              <img src="images/family-dining.jpg" alt="Egg Thali" />
+              <h4>Egg Thali</h4>
+            </div>
+            <div class="dish-card">
+              <img src="images/dining-hall.jpg" alt="Chicken Thali" />
+              <h4>Chicken Thali</h4>
+            </div>
+            <div class="dish-card">
+              <img src="images/reception.jpg" alt="Mutton Thali" />
+              <h4>Mutton Thali</h4>
+            </div>
+            <div class="dish-card">
+              <img src="images/story-board.jpg" alt="Mutton Fry Thali" />
+              <h4>Mutton Fry Thali</h4>
+            </div>
+            <div class="dish-card">
+              <img src="images/interior-view.jpg" alt="Solkadi & Buttermilk" />
+              <h4>Solkadi &amp; Buttermilk</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OUR STORY / HERITAGE -->
+    <section class="section story-section" id="story">
+      <div class="container split-grid">
+        <div class="story-visual">
+          <div class="image-frame">
+            <img
+              src="images/story-board.jpg"
+              alt="Bhavani Khanaval traditional heritage board"
+            />
+            <div class="experience-badge">
+              <strong>100%</strong>
+              <span>Authentic Homemade Taste</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-content">
+          <span class="section-tag">Our Story</span>
+          <h2>From a Humble 2008 Counter to a Beloved Coastal Landmark</h2>
+          <p>
+            What began in 2008 as a neighborhood takeaway counter in Bhandup has grown
+            into a full-service hotel and family restaurant celebrated for authentic
+            Malwani and Konkani cuisine.
+          </p>
+          <p>
+            Every curry is simmered with hand-roasted coconut, kokum, and heirloom
+            spices—paired with warm rooms and attentive service for travelers and
+            families alike.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-item">
+              <h3>45+</h3>
+              <p>Coastal &amp; Thali Specialties</p>
+            </div>
+            <div class="stat-item">
+              <h3>100%</h3>
+              <p>Fresh Daily Catch &amp; Spices</p>
+            </div>
+            <div class="stat-item">
+              <h3>24/7</h3>
+              <p>Hotel Front Desk &amp; Comfort</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HOTEL & DINING SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Stay &amp; Dining</span>
+          <h2>Hospitality Beyond the Table</h2>
+          <p>
+            Whether you are visiting for a family dinner, a weekend stay, or a grand
+            celebration, we have you covered.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">&#127869;</div>
+            <h3>Family Dine-In</h3>
+            <p>
+              Warm, air-conditioned dining hall designed for relaxed family meals and
+              corporate lunches.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">&#128719;</div>
+            <h3>Boutique Hotel Rooms</h3>
+            <p>
+              Clean, well-appointed AC rooms with 24/7 room service, Wi-Fi, and
+              complimentary breakfast.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">&#127881;</div>
+            <h3>Catering &amp; Party Orders</h3>
+            <p>
+              Customized Malwani &amp; Indian buffet menus for weddings, birthdays,
+              and office gatherings.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">&#128666;</div>
+            <h3>Takeaway &amp; Delivery</h3>
+            <p>
+              Hygienically packed meals delivered hot via direct order, Swiggy, and
+              Zomato.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 5A. PROMO CALL-TO-ACTION BANNER -->
+    <section class="section promo-section">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-visuals">
+            <img src="images/family-dining.jpg" alt="Bhavani Khanaval Family Dining" class="promo-circle sm top" />
+            <img src="images/dining-hall.jpg" alt="Bhavani Khanaval Dining Hall" class="promo-circle sm bottom" />
+            <div class="promo-main-wrap">
+              <img src="images/entrance.jpg" alt="Bhavani Khanaval Entrance" class="promo-circle lg" />
+              <div class="promo-badge">
+                <span>Save</span>
+                <strong>20%</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="promo-content">
+            <span class="promo-eyebrow">Craving homely-cooked Maharashtrian food?</span>
+            <h2>Visit Bhavani Khanaval for a meal that feels like home!</h2>
+            <a href="tel:+919819152017" class="btn-call-now">Call Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5B. SWAD DIARIES / INTERIOR GALLERY -->
+    <section class="section gallery-section" id="diaries">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Swad Diaries</span>
+          <h2>Inside Bhavani Khanaval</h2>
+          <p>
+            A warm, hygienic, and welcoming space crafted for families, travelers,
+            and lovers of authentic Maharashtrian cuisine.
+          </p>
+        </div>
+
+        <div class="gallery-slider-wrap">
+          <div class="gallery-grid" id="galleryTrack">
+            <figure class="gallery-item">
+              <img src="images/entrance.jpg" alt="Bhavani Khanaval illuminated entrance" />
+              <figcaption>Grand Illuminated Entrance</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="images/reception.jpg" alt="Bhavani Khanaval reception desk" />
+              <figcaption>Warm Welcome &amp; Reception</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="images/family-dining.jpg" alt="Family dining section" />
+              <figcaption>Dedicated Family Section</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="images/dining-hall.jpg" alt="Main dining hall" />
+              <figcaption>Spacious Main Dining Hall</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="images/story-board.jpg" alt="Bhavani Khanaval Heritage Board" />
+              <figcaption>Authentic Homemade Heritage</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="images/interior-view.jpg" alt="Bright Dining Interior" />
+              <figcaption>Clean &amp; Hygienic Ambience</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 5C. WHAT MAKES US SPECIAL (Continuous Card Slider) -->
+    <section class="section special-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" style="color: #f6d58e;">A Taste Of Tradition &mdash; Bhavani Khanaval</span>
+          <h2 style="color: #ffffff;">WHAT MAKES US SPECIAL</h2>
+        </div>
+
+        <div class="special-slider-wrap">
+          <div class="special-track" id="specialTrack">
+            <div class="special-card">
+              <img src="images/story-board.jpg" alt="Authentic Homemade Recipes" />
+              <h3>Authentic Homemade Recipes</h3>
+              <p>Traditional Maharashtrian &amp; Konkani recipes passed down with pure ghar-guti taste.</p>
+            </div>
+            <div class="special-card">
+              <img src="images/entrance.jpg" alt="In-House Masalas" />
+              <h3>In-House Masalas, Made with Love</h3>
+              <p>Hand-roasted and freshly ground spices every morning for unmatched aroma.</p>
+            </div>
+            <div class="special-card">
+              <img src="images/dining-hall.jpg" alt="Fresh Ingredients" />
+              <h3>Fresh Ingredients, Rich Flavors</h3>
+              <p>Locally sourced vegetables, quality meats, and fragrant Indrayani rice daily.</p>
+            </div>
+            <div class="special-card">
+              <img src="images/reception.jpg" alt="Hygienic Kitchen" />
+              <h3>Hygienic &amp; Clean Kitchen</h3>
+              <p>Strict cleanliness and standardized cooking practices across every thali.</p>
+            </div>
+            <div class="special-card">
+              <img src="images/family-dining.jpg" alt="Value for Money" />
+              <h3>Value for Money Thalis</h3>
+              <p>Hearty, satisfying meals starting at &#8377;120 without compromising on quality.</p>
+            </div>
+            <div class="special-card">
+              <img src="images/interior-view.jpg" alt="Warm Family Hospitality" />
+              <h3>Warm Family Hospitality</h3>
+              <p>Dedicated Family Section in Chinchwad where every guest is welcomed like family.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5D. EVENT & CATERING BANNER -->
+    <section class="section event-section">
+      <div class="container">
+        <div class="event-banner">
+          <div class="event-visuals">
+            <img src="images/entrance.jpg" alt="Bhavani Khanaval Catering" class="event-img primary" />
+            <img src="images/family-dining.jpg" alt="Bhavani Khanaval Family Dining" class="event-img secondary" />
+          </div>
+
+          <div class="event-content">
+            <h2>HOSTING AN EVENT?<br />LET BHAVANI KHANAVAL SERVE THE FLAVOUR!</h2>
+            <p>
+              From private parties to pujas and corporate gatherings, we bring
+              authentic Maharashtrian veg &amp; non-veg delights straight to your
+              celebration.
+            </p>
+            <p class="event-italic">
+              Delicious. Hygienic. Memorable &ndash; Book your catering with Bhavani
+              Khanaval today!
+            </p>
+            <a href="tel:+919819152017" class="btn btn-primary">Call Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GUEST REVIEWS -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Guest Love</span>
+          <h2>What Our Guests Say</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+            <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p class="quote">
+              &ldquo;The Surmai Thali and Solkadhi taste just like a home-cooked
+              Malvani meal. Easily our go-to family spot in Bhandup.&rdquo;
+            </p>
+            <footer>&mdash; Rohan Kulkarni, Mumbai</footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p class="quote">
+              &ldquo;Stayed for two nights on a business trip. Spotless rooms,
+              courteous staff, and incredible room-service seafood.&rdquo;
+            </p>
+            <footer>&mdash; Sneha Deshmukh, Pune</footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p class="quote">
+              &ldquo;Ordered party catering for 50 guests—every single dish arrived
+              piping hot and everyone raved about the Kombdi Vade.&rdquo;
+            </p>
+            <footer>&mdash; Amit Sawant, Thane</footer>
+          </blockquote>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 6B. BLOG SECTION (3 Cards) -->
+    <section class="section blog-section" id="blog">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">From Our Kitchen</span>
+          <h2>Latest Stories &amp; Food Blog</h2>
+          <p>
+            Discover the traditions, spices, and stories behind our authentic
+            Maharashtrian &amp; Konkani thalis.
+          </p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-thumb">
+              <img src="images/entrance.jpg" alt="Secret Behind Homemade Maharashtrian Thali" />
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span class="badge badge-veg">Tradition</span>
+                <span>Dec 02, 2026</span>
+              </div>
+              <h3>The Secret Behind Our Homemade Maharashtrian Thali</h3>
+              <p>
+                From hand-roasted spices to fresh bhakri and Indrayani rice,
+                explore how we keep every meal truly ghar-guti.
+              </p>
+              <a href="blog.html#article-1" class="blog-link">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-thumb">
+              <img src="images/family-dining.jpg" alt="Family Dining at Bhavani Khanaval" />
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span class="badge badge-nonveg">Dining</span>
+                <span>Nov 28, 2026</span>
+              </div>
+              <h3>Why Families Love Dining at Bhavani Khanaval</h3>
+              <p>
+                A look inside our dedicated family section, hygienic kitchen
+                standards, and warm hospitality in Chinchwad.
+              </p>
+              <a href="blog-2.html" class="blog-link">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-thumb">
+              <img src="images/reception.jpg" alt="Solkadi and Buttermilk Cooling Drinks" />
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span class="badge badge-veg">Wellness</span>
+                <span>Nov 20, 2026</span>
+              </div>
+              <h3>Solkadi &amp; Buttermilk: The Perfect Meal Companions</h3>
+              <p>
+                Why a chilled glass of kokum-coconut Solkadhi or spiced Taak
+                completes every hearty thali experience.
+              </p>
+              <a href="blog-3.html" class="blog-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RESERVATION & CONTACT -->
+    <section class="section contact-section" id="reserve">
+      <div class="container contact-grid" id="contact">
+        <div class="contact-info">
+          <span class="section-tag">Visit &amp; Book</span>
+          <h2>Reserve a Table or Room</h2>
+          <p>
+            Planning a family dinner, weekend stay, or bulk party order? Reach out
+            directly or send us a quick reservation request.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <strong>Address:</strong>
+              D/17 Gr. Floor, Eastern Business District, LBS Marg, Bhandup West,
+              Mumbai 400078
+            </li>
+            <li>
+              <strong>Phone:</strong>
+              <a href="tel:+919819152017">+91 98191 52017</a>
+            </li>
+            <li>
+              <strong>Email:</strong>
+              <a href="mailto:info@bhavanikhanaval.com">info@bhavanikhanaval.com</a>
+            </li>
+            <li>
+              <strong>Hours:</strong>
+              Mon &ndash; Sun: 11:00 AM &ndash; 11:30 PM
+            </li>
+          </ul>
+        </div>
+
+        <form class="booking-form" action="#" method="post">
+          <h3>Quick Reservation Request</h3>
+          <div class="form-row">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Aarav Patil" required />
+          </div>
+          <div class="form-row two-col">
+            <div>
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98XXX XXXXX" required />
+            </div>
+            <div>
+              <label for="guests">Guests / Rooms</label>
+              <select id="guests" name="guests">
+                <option value="2">2 Guests (Table)</option>
+                <option value="4">4 Guests (Table)</option>
+                <option value="6+">6+ Guests (Family Table)</option>
+                <option value="room">Hotel Room Inquiry</option>
+                <option value="catering">Party / Catering</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="date">Preferred Date &amp; Time</label>
+            <input type="datetime-local" id="date" name="date" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER (4-Column Layout with Gallery of Ambience) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <img src="images/logo.svg" alt="Bhavani Khanaval Logo" height="48" />
+        </a>
+        <p class="footer-note">
+          Bhavani Khanaval brings authentic homemade Maharashtrian &amp; Konkani
+          flavors, prepared fresh daily with traditional spices and warm
+          hospitality.
+        </p>
+        <div class="footer-socials" aria-label="Social Media Links">
+          <a href="https://wa.me/919819152017" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.78h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.44 9.88-9.88 9.88zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="tel:+919819152017" aria-label="Phone" title="Call +91 98191 52017">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#story">Our Story</a>
+          <a href="#menu">Menu</a>
+          <a href="#services">Swad Offerings</a>
+          <a href="#diaries">Swad Diaries</a>
+          <a href="#reviews">Taste Talks</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <span class="fc-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </span>
+            <span>Sai Arcade, Near ICICI Bank, Opposite Hotel Shipra, Tharmax Chowk, Sambhaji Nagar, Chinchwad 411019</span>
+          </li>
+          <li>
+            <span class="fc-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </span>
+            <a href="tel:+919819152017">+91 98191 52017</a>
+          </li>
+          <li>
+            <span class="fc-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </span>
+            <a href="mailto:info@bhavanikhanaval.com">info@bhavanikhanaval.com</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Gallery of Ambience</h4>
+        <div class="footer-gallery">
+          <img src="images/entrance.jpg" alt="Entrance" />
+          <img src="images/reception.jpg" alt="Reception" />
+          <img src="images/family-dining.jpg" alt="Family Dining" />
+          <img src="images/dining-hall.jpg" alt="Dining Hall" />
+          <img src="images/story-board.jpg" alt="Heritage Board" />
+          <img src="images/interior-view.jpg" alt="Interior View" />
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="copyright">&copy; Copyright 2026 <strong>Bhavani Khanaval</strong>. All Rights Reserved.</p>
+        <p class="copyright">
+          <a href="#home">Privacy Policy</a> &nbsp;|&nbsp; <a href="#home">Terms &amp; Conditions</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING LEFT-SIDE WHATSAPP & CALL BUTTONS -->
+  <div class="floating-actions" aria-label="Quick Contact">
+    <a
+      href="https://wa.me/919819152017"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-btn float-whatsapp"
+      aria-label="Chat on WhatsApp"
+      title="Chat on WhatsApp"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.78h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.44 9.88-9.88 9.88zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+      </svg>
+    </a>
+
+    <a
+      href="tel:+919819152017"
+      class="float-btn float-call"
+      aria-label="Call Now"
+      title="Call Now"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+    </a>
+  </div>
+
+  <!-- FIXED RIGHT-SIDE BACK-TO-TOP ARROW -->
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top" title="Back to Top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- ENQUIRY POPUP MODAL -->
+  <div class="modal-overlay" id="enquiryModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeEnquiryModal" aria-label="Close popup">&times;</button>
+      <span class="section-tag">Bhavani Khanaval</span>
+      <h3 id="modalTitle">Quick Enquiry</h3>
+      <p class="modal-sub">Book a table, hotel room, or party catering—we'll get back to you shortly.</p>
+
+      <form id="enquiryForm" class="booking-form modal-form">
+        <div class="form-row">
+          <label for="mName">Full Name</label>
+          <input type="text" id="mName" placeholder="e.g. Aarav Patil" required />
+        </div>
+        <div class="form-row two-col">
+          <div>
+            <label for="mPhone">Phone Number</label>
+            <input type="tel" id="mPhone" placeholder="+91 98XXX XXXXX" required />
+          </div>
+          <div>
+            <label for="mType">Enquiry Type</label>
+            <select id="mType">
+              <option value="Table Reservation">Table Reservation</option>
+              <option value="Hotel Room">Hotel Room</option>
+              <option value="Party / Catering">Party / Catering</option>
+              <option value="Bulk Thali Order">Bulk Thali Order</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="mMessage">Message / Preferred Date</label>
+          <input type="text" id="mMessage" placeholder="e.g. Tomorrow 8:00 PM for 4 guests" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Submit Enquiry</button>
+        <p class="form-success" id="enquirySuccess" hidden>Thank you! Your enquiry has been received.</p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.classList.toggle("active", isOpen);
+      menuToggle.setAttribute("aria-expanded", isOpen);
+    });
+
+    // Hero Banner Slider
+    const slides = document.querySelectorAll(".hero-slide");
+    const dots = document.querySelectorAll(".slider-dots .dot");
+    let currentSlide = 0;
+    let slideTimer;
+
+    function showSlide(index) {
+      slides[currentSlide].classList.remove("active");
+      currentSlide = (index + slides.length) % slides.length;
+      slides[currentSlide].classList.add("active");
+    }
+
+    function startAutoSlide() {
+      slideTimer = setInterval(() => showSlide(currentSlide + 1), 4500);
+    }
+
+    function resetAutoSlide() {
+      clearInterval(slideTimer);
+      startAutoSlide();
+    }
+
+    document.getElementById("prevSlide").addEventListener("click", () => {
+      showSlide(currentSlide - 1);
+      resetAutoSlide();
+    });
+
+    document.getElementById("nextSlide").addEventListener("click", () => {
+      showSlide(currentSlide + 1);
+      resetAutoSlide();
+    });
+
+    startAutoSlide();
+
+    // Enquiry Popup Modal
+    const enquiryModal = document.getElementById("enquiryModal");
+    const openEnquiryBtn = document.getElementById("openEnquiryModal");
+    const closeEnquiryBtn = document.getElementById("closeEnquiryModal");
+    const enquiryForm = document.getElementById("enquiryForm");
+    const enquirySuccess = document.getElementById("enquirySuccess");
+
+    function openModal() {
+      enquiryModal.classList.add("open");
+      enquiryModal.setAttribute("aria-hidden", "false");
+    }
+
+    function closeModal() {
+      enquiryModal.classList.remove("open");
+      enquiryModal.setAttribute("aria-hidden", "true");
+    }
+
+    openEnquiryBtn.addEventListener("click", openModal);
+    closeEnquiryBtn.addEventListener("click", closeModal);
+    enquiryModal.addEventListener("click", (e) => {
+      if (e.target === enquiryModal) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && enquiryModal.classList.contains("open")) closeModal();
+    });
+    enquiryForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      enquirySuccess.hidden = false;
+      enquiryForm.reset();
+    });
+
+    // Animated Counters
+    const counters = document.querySelectorAll(".counter-num");
+    let countersStarted = false;
+
+    function animateCounters() {
+      if (countersStarted) return;
+      countersStarted = true;
+      counters.forEach((el) => {
+        const target = Number(el.dataset.target);
+        const duration = 1400;
+        const startTime = performance.now();
+
+        function update(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const value = Math.floor(progress * target);
+          el.textContent = "+" + value.toLocaleString("en-IN");
+          if (progress < 1) {
+            requestAnimationFrame(update);
+          } else {
+            el.textContent = "+" + target.toLocaleString("en-IN");
+          }
+        }
+        requestAnimationFrame(update);
+      });
+    }
+
+    const counterSection = document.querySelector(".counter-section");
+    if (counterSection) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          if (entries[0].isIntersecting) {
+            animateCounters();
+            observer.disconnect();
+          }
+        },
+        { threshold: 0.25 }
+      );
+      observer.observe(counterSection);
+    }
+
+    // Chef's Signature Dishes Continuous Slider
+    const dishTrack = document.getElementById("dishTrack");
+    dishTrack.innerHTML += dishTrack.innerHTML;
+
+    // What Makes Us Special Continuous Slider
+    const specialTrack = document.getElementById("specialTrack");
+    specialTrack.innerHTML += specialTrack.innerHTML;
+
+    // Inside Bhavani Khanaval Continuous Gallery Slider
+    const galleryTrack = document.getElementById("galleryTrack");
+    galleryTrack.innerHTML += galleryTrack.innerHTML;
+
+    // Back-to-Top Arrow
+    document.getElementById("scrollTopBtn").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>
