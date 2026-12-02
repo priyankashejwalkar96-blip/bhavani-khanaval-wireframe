@@ -1371,6 +1371,29 @@ img {
   text-decoration: underline;
 }
 
+/* Page Banner (Privacy Policy & Terms Pages) */
+.page-banner {
+  background: linear-gradient(rgba(139, 30, 19, 0.82), rgba(24, 14, 11, 0.88)),
+    url("images/entrance.jpg") center/cover no-repeat;
+  color: #ffffff;
+  text-align: center;
+  padding: 150px 20px;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+}
+
+.page-banner h1 {
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  margin-bottom: 8px;
+}
+
+.page-banner p {
+  font-size: 0.9rem;
+  color: #f6d58e;
+  font-weight: 500;
+}
+
 /* Single Blog Page + Right Sidebar */
 .blog-layout {
   display: grid;
