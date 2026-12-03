@@ -596,6 +596,20 @@ img {
   display: block;
 }
 
+.story-section .split-grid {
+  align-items: stretch;
+}
+
+.story-section .story-visual,
+.story-section .image-frame {
+  height: 100%;
+}
+
+.story-section .image-frame img {
+  height: 100%;
+  min-height: 430px;
+}
+
 .experience-badge {
   position: absolute;
   bottom: 24px;
